@@ -18,5 +18,3 @@
 ### Development
 
 1. [OTA Updates](https://github.com/presentium/meta/wiki/OTA-Updates)
-
-### Documentation
