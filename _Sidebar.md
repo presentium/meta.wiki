@@ -22,6 +22,7 @@
 ### Features
 
 1. [RPI Client]()
+1. [Dashboard]()
 
 ## Development
 
