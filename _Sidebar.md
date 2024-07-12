@@ -10,7 +10,7 @@
 
 ## Project Specifications
 
-### Organization
+### Overview
 
 1. [Description & Context](https://github.com/presentium/meta/wiki/Project-Description)
 1. [Bill of Specifications](https://github.com/presentium/meta/wiki/Cahier-des-charges)
