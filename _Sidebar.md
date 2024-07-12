@@ -13,6 +13,7 @@
 1. [Description & Context](https://github.com/presentium/meta/wiki/Project-Description)
 2. [Bill of Specifications](https://github.com/presentium/meta/wiki/Cahier-des-charges)
 3. [Data Model](https://github.com/presentium/meta/wiki/Mod%C3%A9lisation)
+4. [Contributing Guidelines](https://github.com/presentium/meta/blob/main/CONTRIBUTING.md)
 
 ### Development
 
