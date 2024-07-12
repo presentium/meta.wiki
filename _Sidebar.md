@@ -8,7 +8,7 @@
 
 ----
 
-### Project Specifications
+## Project Specifications
 
 1. [Description & Context](https://github.com/presentium/meta/wiki/Project-Description)
 1. [Bill of Specifications](https://github.com/presentium/meta/wiki/Cahier-des-charges)
@@ -17,6 +17,10 @@
 1. [Data Model](https://github.com/presentium/meta/wiki/Mod%C3%A9lisation)
 1. [Contributing Guidelines](https://github.com/presentium/meta/blob/main/CONTRIBUTING.md)
 
-### Development
+### Features
+
+1. [RPI Client]()
+
+## Development
 
 1. [OTA Updates](https://github.com/presentium/meta/wiki/OTA-Updates)
