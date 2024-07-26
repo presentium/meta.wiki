@@ -52,6 +52,22 @@ Deployment:
 - Built by GitHub Actions
 - Run with Kubernetes hosted on AWS
 
+### Raspberry Client App
+
+Technology stack:
+
+- Python
+
+Testing:
+
+- pytest
+
+Deployment:
+
+- Packaging in DEB
+- Built by GitHub Actions
+- Run with a systemd service on debian
+
 ### Documentation & Landing Sites
 
 Application stack:
