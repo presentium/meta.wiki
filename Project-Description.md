@@ -24,28 +24,38 @@ L'ensemble de ces fonctionnalités offrira à la HEIG-VD un moyen fiable et effi
 - Connexion professeur
 - Création d'un cours avec les données suivantes :
   - Nom du cours
-  - Horaire (jour de la semaine, heure de début et heure de fin)
+  - Semestre
   - Liste des élèves (noms et adresses mails)
 - Ajout d'une présence manuellement pour un cours
 - Affichage de la liste de présence d'un cours pour un jour donné
 - Affichage du taux de présence de chaque élève pour un cours donné
-- Affichage de la liste des boitiers de présence
-- Liaison d'un (ou plusieurs) boitier(s) de présence avec un enseignant
-- Changement de mode d'un boitier
+- Affichage de la liste des boitiers de présence assignés à l'enseignant
+- Changement de mode d'un boitier (mode présence et mode enregistrement)
 
 ### Côté admin
-- Affichage de la liste des boitiers de présence
-- Gestion des boitiers de présence (ajout, suppression, modification, ...)
+- Affichage de la liste complète des boitiers de présence
+- Gestion des boitiers de présence (suppression, modification, ...)
+- Assignation d'un boitier à un enseignant
+- Créer et modifier des comptes professeurs
 
 ### Côté élève
 - Liaison d'une carte étudiante avec un compte HEIG-VD
 - Affichage de la liste des cours suivis
 - Affichage du taux de présence pour un cours donné
+- Changement de mot de passe
+- Liaison d'une carte étudiante avec l'étudiant en utilisant l'identifiant de la carte
 
 ## Boitier de présence
 ### Mode enregistrement
-- Possibilité de séléctionner un étudiant parmis la liste des étudiants du cours
-- Liaison d'une carte étudiante avec l'étudiant séléctionné
+- Possibilité de passer la carte sur le boitier pour obtenir un identifiant correspondant à la carte
 
 ### Mode présence
 - Passage de la carte étudiante sur le boitier afin d'enregistrer la présence au cours
+
+# Non-Fonctionnel
+- Connexion sécurisée entre les boitiers et le système
+- Mise à l'échelle automatique du système pour absorber la charge
+- La présence d'un étudiant doit pouvoir être enregistrée en moins de 5 secondes
+- La liaison de la carte d'un étudiant à son compte doit pouvoir être fait en moins de 2 minutes
+- Disponibilité du système de 99,9% minimum
+- Le prix complet de fabrication d'un boitier doit être inférieur à 200.- TTC
