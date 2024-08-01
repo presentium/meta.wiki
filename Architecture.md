@@ -25,9 +25,7 @@ Testing:
 
 Deployment:
 
-- Packaging as Docker image
-- Built by GitHub Actions
-- Run with Kubernetes hosted on AWS
+- Deployed on the edge with NuxtHub and Cloudflare Pages configured automatically from the repository
 
 ### Backend API
 
