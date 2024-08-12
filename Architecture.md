@@ -45,8 +45,8 @@ Testing:
 
 Deployment:
 
-- Packaging with Docker
-- Using Spring Native images
+- Packaging to the GitHub Container Registry
+- Using the Google JIB toolkit
 - Built by GitHub Actions
 - Run with Kubernetes hosted on AWS
 
